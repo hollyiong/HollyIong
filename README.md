@@ -17,8 +17,5 @@ I build the dashboards and tools I used to wish existed on the floor.
 | [retail-case-studies](https://github.com/hollyiong/retail-case-studies) | Reasoning from data to a decision in writing. |
 
 **Background**
-Seven years at DFS Group (LVMH) in Macau — 33-brand portfolio, $11M+ annual revenue,
-CRM revenue +76% to $1.9M, repeat purchase 54%. Details in the portfolio pages.
-
-**Elsewhere**
-[linkedin.com/in/hollyiong](https://linkedin.com/in/hollyiong) · iongkain@ymail.com
+Seven years at LVMH Group in Macau — multi & mono-brand portfolio, $11M+ annual revenue,
+CRM revenue +76% to US$1.9M, repeat purchase 54%. Details in the portfolio pages.
