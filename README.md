@@ -14,7 +14,7 @@ I build the dashboards and tools I used to wish existed on the floor.
 |---|---|
 | [daily-kpi-dashboard](https://github.com/hollyiong/daily-kpi-dashboard) | A working POS KPI dashboard — Sales, Conversion, UPT, AOV, MTD/YoY, by brand, store and SKU. Live demo included. |
 | [vic-clienteling-copilot](https://github.com/hollyiong/vic-clienteling-copilot) | A clienteling message generator for VIC outreach with compliance guardrails — template mode runs offline, LLM mode optional. |
-| [HollyIong](https://github.com/hollyiong/HollyIong) | Role-specific portfolio pages (single-file HTML, print-ready). |
+| [retail-case-studies](https://github.com/hollyiong/retail-case-studies) | Reasoning from data to a decision in writing. |
 
 **Background**
 Seven years at DFS Group (LVMH) in Macau — 33-brand portfolio, $11M+ annual revenue,
