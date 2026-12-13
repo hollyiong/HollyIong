@@ -1,6 +1,6 @@
 ### Holly Iong
 
-Commercial operator in luxury travel retail — category, CRM and performance.
+Commercial leader in luxury travel retail — category, CRM and performance.
 I build the dashboards and tools I used to wish existed on the floor.
 
 **What I actually do**
