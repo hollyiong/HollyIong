@@ -10,7 +10,7 @@ I build the dashboards and tools I used to wish existed on the floor.
 
 **Four repos worth opening**
 
-| Repo | What it shows |
+| Repo | Challenges and Approach |
 |---|---|
 | [luxury-dashboard](https://hollyiong.github.io/luxury-dashboard/) | Luxury retail leaders often rely on static, backward-looking reports that reveal missed sales targets too late to fix them; this dashboard solves that by uniting real-time revenue pacing with interactive cross-filtering across stores, client tiers, and advisors so executives can pinpoint root causes and take corrective action immediately. |
 | [daily-kpi-dashboard](https://github.com/hollyiong/daily-kpi-dashboard) | Retail managers often struggle to see why daily sales lag behind last year—whether due to lower foot traffic, weaker conversion, or smaller basket sizes—until it is too late to adjust; this dashboard solves that by uniting daily POS KPIs (Traffic, Conversion, UPT, AOV) with granular YoY comparisons across stores, brands, categories, and top SKUs so managers can diagnose performance gaps every morning. |
